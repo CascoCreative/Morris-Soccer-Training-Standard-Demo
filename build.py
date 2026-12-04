@@ -2,7 +2,7 @@
 Edit page content below; header, footer and banner are shared."""
 import json
 
-BASE = "https://morris-soccer-training-demo-standard.morrissportssites.workers.dev/"
+BASE = "https://morris-soccer-training-standard-demo.morrissportssites.workers.dev/"
 LIVE = "https://morris-soccer-training.morrissportssites.workers.dev/"
 PHONE, PHONE_TEL, EMAIL = "(207) 239-4880", "+12072394880", "morris3ryan@gmail.com"
 
@@ -339,7 +339,7 @@ about = head("about.html",
              "Ryan Morris is a defender at Union College with five years of ECNL and two years of MLS Next. He trains players ages 8-16 in Portland, Maine.") + page_hero(
     "02", "About the coach", 'Ryan <span class="accent">Morris</span>',
     "Defender, No. 4, Union College men's soccer. I train young players in the Portland, Maine area.",
-    ("rising.webp", "Ryan Morris on the ball for Phoenix Rising", 800, 1000, "50% 15%")) + f"""
+    ("rising-wide.webp", "Ryan Morris on the ball for Phoenix Rising", 1400, 931, "55% 45%")) + f"""
 
 <section class="sec" aria-labelledby="col-h">
   <div class="wrap split">
@@ -376,16 +376,6 @@ about = head("about.html",
   </div>
 </section>
 
-<section class="sec" aria-labelledby="potg-h">
-  <div class="wrap split flip">
-    <figure class="frame potg rv-img"><img src="potg.webp" alt="Union College men's soccer graphic: Player of the Game vs. St. Lawrence, Ryan Morris, defender" width="700" height="875" loading="lazy"></figure>
-    <div>
-      <p class="eyebrow rv">Recognition</p>
-      <h2 id="potg-h" class="display rv" style="--d:.08s">Player of <span class="accent">the game</span></h2>
-      <p class="lead rv" style="--d:.16s;margin-top:1.25rem">Named Player of the Game by Union College men's soccer against St. Lawrence.</p>
-    </div>
-  </div>
-</section>
 {cta("Train with Ryan", "Individual and small-group sessions in the Portland area for ages 8-16.")}
 """ + FOOT
 
