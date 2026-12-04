@@ -1,5 +1,5 @@
 {
   "name": "morris-soccer-training-standard-demo",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./morris-soccer-training-demo-standard", "not_found_handling": "404-page" }
+  "assets": { "directory": "./Morris-Soccer-Training-Demo-Standard/morris-soccer-training-demo-standard", "not_found_handling": "404-page" }
 }
