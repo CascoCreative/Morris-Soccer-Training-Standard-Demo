@@ -48,8 +48,7 @@
 <main id="main">
 
 <section class="hero">
-  <div class="stripes" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
+  <div class="wrap hero-grid">
     <div class="hero-text">
       <p class="eyebrow load">Ages 8-16 &middot; All skill levels</p>
       <h1 class="display" style="margin-top:1rem">
@@ -62,16 +61,25 @@
         <a href="book.html" class="btn btn-lg">Book a Session <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
         <a href="training.html" class="btn btn-lg btn-ghost">See Training</a>
       </div>
-      <ul class="hero-meta load" style="--d:.8s"><li>From $20</li><li>60-90 min</li><li>Groups up to 6</li></ul>
+    </div>
+    <div class="hero-visual load" style="--d:.2s">
+      <div class="hero-photo">
+        <picture>
+          <source media="(max-width:639px)" srcset="hero-phone.webp" width="800" height="840">
+          <img src="hero.webp" alt="Ryan Morris dribbling the ball in a Union College match" width="1600" height="1066" fetchpriority="high">
+        </picture>
+      </div>
+      <p class="hero-badge"><b>No. 4</b>Union College defender</p>
     </div>
   </div>
-  <div class="hero-photo">
-    <picture>
-      <source media="(max-width:639px)" srcset="hero-phone.webp" width="800" height="840">
-      <img src="hero.webp" alt="Ryan Morris dribbling the ball in a Union College match" width="1600" height="1066" fetchpriority="high">
-    </picture>
+  <div class="hero-stats load" style="--d:.85s">
+    <dl class="wrap">
+      <div><dd><span data-count="7">7</span><em>+</em></dd><dt>Years ECNL &amp; MLS Next</dt></div>
+      <div><dd>8-16</dd><dt>Ages trained</dt></div>
+      <div><dd><span data-count="6">6</span></dd><dt>Max group size</dt></div>
+      <div><dd><em>$</em>20</dd><dt>Sessions from</dt></div>
+    </dl>
   </div>
-  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
 </section>
 
 <div class="ticker" aria-hidden="true"><div class="ticker-track">
